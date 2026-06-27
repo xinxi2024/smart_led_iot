@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>ESP32 智能灯</title>
+  <style>
+    body { font-family: Arial; text-align: center; margin-top: 50px; }
+    h1 { color: #333; }
+    .btn { padding: 15px 30px; margin: 10px; font-size: 20px; border: none; border-radius: 8px; cursor: pointer; }
+    .on { background: #4CAF50; color: white; }
+    .off { background: #f44336; color: white; }
+    .status { font-size: 24px; margin: 20px; }
+  </style>
+</head>
+<body>
+  <h1>ESP32 智能灯</h1>
+  <div class="status">当前状态: <b id="state">)rawliteral";
+  
+  html += (ledState ? "✅ 已开启" : "❌ 已关闭");
+  html += R"rawliteral(</b></div>
+  
+  <button class="btn on" onclick="location.href='/on'">开灯</button>
+  <button class="btn off" onclick="location.href='/off'">关灯</button>
+  
+</body>
+</html>
